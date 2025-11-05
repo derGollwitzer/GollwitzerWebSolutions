@@ -1,0 +1,1 @@
+<?php echo '<div>section-gallery.php section placeholder</div>'; ?>

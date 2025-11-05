@@ -1,0 +1,1 @@
+<?php echo '<div>section-contact.php section placeholder</div>'; ?>
